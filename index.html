@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic powerups</title>
+
+    <!-- linkear el styler y el js -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    
+</head>
+<body>
+    <h1> Sonic the Hedgehog</h1>
+
+    <div class="contenedor">
+        <img id="personaje" src="img/sonic normal.gif" alt="Sonic estado base">
+    </div>
+
+    <div class = "botones">
+        <button onclick="cambiarFase('esmeraldas')">
+            <img src="img/esmeraldasSUPER.png">
+        </button>
+        
+        <button onclick="cambiarFase('lobo')">
+            <img src="img/loboWOLF.png">
+        </button>
+
+        <button onclick="cambiarFase('demonio')">
+            <img src = "img/demonioEXE.png">
+        </button>
+    </div>
+
+</body>
+</html>
